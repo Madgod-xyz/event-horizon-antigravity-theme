@@ -44,7 +44,6 @@
   },
   "wallpapers": {
     "home": { "src": "assets/event-horizon-home.webp", "rendering": "auto", "opacity": 1 },
-    "chat": { "src": "assets/event-horizon-chat.webp", "rendering": "auto", "opacity": 0.56 },
-    "chatColumn": { "src": "assets/event-horizon-column.svg", "rendering": "auto", "opacity": 1 }
+    "chat": { "src": "assets/event-horizon-chat.webp", "rendering": "auto", "opacity": 0.34 }
   }
 }

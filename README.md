@@ -29,7 +29,7 @@
 
 - **Cinema-grade Schwarzschild raymarching**: Rendered via WebGL2 GLSL at 4K (`3840×2160`) and Lanczos-downsampled to Full HD (`1920×1080`), with multi-pass HDR optical bloom and ACES filmic tone mapping.
 - **Temporal-locked deep space**: Static obsidian void (`#07080C`) and background stars stay pixel-locked across frames so lossless-opened animated WebP deltas pour maximum quality into the accretion disk, lensing arches, photon ring, Doppler flare, and distant supernovae — staying strictly under Antigravity's `4 MiB` per-asset limit.
-- **Dedicated Chat framing & feathered veil**: A gently tilted galactic plane fills the left and right margins outside conversations while a zero-filter, zero-mask SVG reading column (`chatColumn`) keeps prose and syntax-highlighted code razor-sharp.
+- **Dedicated seamless Chat framing**: A gently tilted, balanced-opacity galactic plane spans smoothly behind conversations and wide markdown tables with zero vertical veil seams, keeping prose, tables, and syntax-highlighted code crisp.
 - **Seamless infinite loops**: Both `Home` and `Chat` run at `13.33 fps` (`56` frames, `4.2 s` cycle) with byte-exact rendered loop endpoints.
 
 ---
@@ -70,7 +70,6 @@ git clone https://github.com/Madgod-xyz/event-horizon-antigravity-theme.git "$en
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | `assets/event-horizon-home.webp` | Home | `1920×1080` | `56` @ `13.33 fps` | `4.2 s` (seam MAE `0.194/255`) | `3.87 MiB` |
 | `assets/event-horizon-chat.webp` | Chat | `1920×1080` | `56` @ `13.33 fps` | `4.2 s` (seam MAE `0.223/255`) | `3.92 MiB` |
-| `assets/event-horizon-column.svg` | Chat reading column | Vector | CSS animated | `prefers-reduced-motion` | `2.5 KB` |
 | `assets/logo.svg` | Plugin emblem | `128×128` | Static | — | `1.8 KB` |
 
 ---
