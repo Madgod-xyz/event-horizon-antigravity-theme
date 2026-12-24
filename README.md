@@ -15,13 +15,9 @@
 
 ---
 
-## Previews
+## Preview
 
-### Home
-![Event Horizon Home preview](docs/preview-home.png)
-
-### Chat
-![Event Horizon Chat preview](docs/preview-chat.png)
+![Event Horizon Theme preview](docs/preview.jpg)
 
 ---
 
