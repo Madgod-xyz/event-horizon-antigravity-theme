@@ -17,6 +17,8 @@
 
 ## Preview
 
+<img src="docs/preview-demo.webp" alt="Event Horizon live animated preview" width="100%" />
+
 ![Event Horizon Theme preview](docs/preview.jpg)
 
 ---
