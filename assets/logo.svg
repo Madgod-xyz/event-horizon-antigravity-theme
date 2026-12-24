@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Event Horizon</title>
+  <defs>
+    <linearGradient id="disk">
+      <stop offset="0%" stop-color="#4B7B9E" stop-opacity=".2"/>
+      <stop offset=".13" stop-color="#8EC8E2"/>
+      <stop offset=".32" stop-color="#F1C77E"/>
+      <stop offset=".68" stop-color="#FFF7E4"/>
+      <stop offset=".86" stop-color="#8EC8E2"/>
+      <stop offset="1" stop-color="#4B7B9E" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1=".9" x2="1" y2=".3">
+      <stop offset="0%" stop-color="#6C441E"/>
+      <stop offset=".48" stop-color="#E8B872"/>
+      <stop offset=".83" stop-color="#FFF7E4"/>
+      <stop offset="1" stop-color="#F1C77E"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#FFF7E4"/>
+      <stop offset=".18" stop-color="#F1C77E" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#C78A47" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="126" height="126" rx="28" fill="#07080C" stroke="#E5B97638" stroke-width="2"/>
+  <path fill="url(#light)" opacity=".72" d="M24 57C36 44 38 26 63 26C85 25 95 39 101 53C91 37 81 28 64 29C42 28 37 46 24 57Z"/>
+  <path fill="url(#light)" d="M12 66C36 64 29 32 64 32S92 64 116 66L104 67C85 58 92 37 64 37S43 58 24 67Z"/>
+  <path fill="url(#disk)" d="M17 69C44 70 41 92 64 92S84 70 111 69C86 73 86 95 64 95S42 73 17 69Z"/>
+  <circle cx="64" cy="65" r="20" fill="#020306" stroke="url(#light)" stroke-width="3"/>
+  <circle cx="84" cy="67" r="16" fill="url(#halo)"/>
+  <path fill="url(#disk)" d="M5 67Q64 62 123 67Q64 72 5 67Z"/>
+  <path fill="#FFF7E4" d="M74 67Q84 67 84 57Q84 67 94 67Q84 67 84 77Q84 67 74 67Z"/>
+</svg>

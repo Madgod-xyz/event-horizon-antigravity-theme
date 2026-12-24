@@ -1,0 +1,16 @@
+{
+  "name": "event-horizon-theme",
+  "displayName": "Event Horizon Theme",
+  "version": "1.0.0",
+  "description": "Photorealistic dark-night Antigravity theme featuring Full HD raymarched Gargantua-style gravitational lensing, orbiting starfields, distant supernovae, and a feathered reading-column veil.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "MadGod",
+    "url": "https://github.com/Madgod-xyz"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Madgod-xyz/event-horizon-antigravity-theme"
+  },
+  "homepage": "https://github.com/Madgod-xyz/event-horizon-antigravity-theme"
+}
