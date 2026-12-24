@@ -7,7 +7,7 @@
     "foreground": "#E8ECF2",
     "primary": "#E5B976",
     "primaryForeground": "#090A0F",
-    "codeForeground": "#8EC8E2",
+    "codeForeground": "#A3D9F5",
     "sidebar": "#04060A",
     "card": "#0D111A",
     "sidebarStrong": "#020306",
@@ -44,7 +44,7 @@
   },
   "wallpapers": {
     "home": { "src": "assets/event-horizon-home.webp", "rendering": "auto", "opacity": 1 },
-    "chat": { "src": "assets/event-horizon-chat.webp", "rendering": "auto", "opacity": 0.94 },
+    "chat": { "src": "assets/event-horizon-chat.webp", "rendering": "auto", "opacity": 0.56 },
     "chatColumn": { "src": "assets/event-horizon-column.svg", "rendering": "auto", "opacity": 1 }
   }
 }

@@ -10,11 +10,11 @@
     }
     @media (max-width: 700px) {
       .rails { opacity: .38 }
-      .shoulder { stop-opacity: .69 }
-      .inner { stop-opacity: .93 }
+      .shoulder { stop-opacity: .74 }
+      .inner { stop-opacity: .95 }
     }
     @media (min-width: 960px) {
-      .shoulder { stop-opacity: .49 }
+      .shoulder { stop-opacity: .58 }
     }
     @media (prefers-reduced-motion: reduce) {
       .glint { animation: none; transform: translateY(170px) }
@@ -24,11 +24,11 @@
   <defs>
     <linearGradient id="veil">
       <stop offset="0%" stop-color="#07080C" stop-opacity="0"/>
-      <stop class="shoulder" offset="4.5%" stop-color="#07080C" stop-opacity=".56"/>
-      <stop class="inner" offset="11%" stop-color="#07080C" stop-opacity=".88"/>
-      <stop offset="50%" stop-color="#07080C" stop-opacity=".91"/>
-      <stop class="inner" offset="89%" stop-color="#07080C" stop-opacity=".88"/>
-      <stop class="shoulder" offset="95.5%" stop-color="#07080C" stop-opacity=".56"/>
+      <stop class="shoulder" offset="2.5%" stop-color="#07080C" stop-opacity=".64"/>
+      <stop class="inner" offset="6.5%" stop-color="#07080C" stop-opacity=".92"/>
+      <stop offset="50%" stop-color="#07080C" stop-opacity=".94"/>
+      <stop class="inner" offset="93.5%" stop-color="#07080C" stop-opacity=".92"/>
+      <stop class="shoulder" offset="97.5%" stop-color="#07080C" stop-opacity=".64"/>
       <stop offset="100%" stop-color="#07080C" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="rail" x2="0" y2="1">
